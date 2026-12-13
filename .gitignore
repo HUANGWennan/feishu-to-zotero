@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/prepare.py
+!/test_prepare.py
+!/test-headless.cjs
+!/fixture.js
+!/fixture.png
+!/updates.json
+!/addon/
+!/addon/manifest.json
+!/addon/bootstrap.js
